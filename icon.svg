@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <!-- Dunkler Atelier-Hintergrund mit sanfter Tiefe (ohne Fremdlogos oder Text) -->
+    <linearGradient id="atelierBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d211b"/>
+      <stop offset="55%" stop-color="#153b30"/>
+      <stop offset="100%" stop-color="#1f5947"/>
+    </linearGradient>
+    <radialGradient id="atelierGlow" cx="48%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#d8efe6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d211b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="iconDropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#040c09" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- App-Hintergrund -->
+  <rect width="512" height="512" rx="116" fill="url(#atelierBg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#atelierGlow)"/>
+
+  <!-- Offene Buch-Doppelseite (inspiriert vom Book-Creator-Schnitt-/Falzrahmen) -->
+  <g filter="url(#iconDropShadow)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Linke Seite -->
+    <path
+      d="M 256 146 L 106 112 C 94 109 84 118 84 130 L 84 362 C 84 373 93 382 104 384 L 256 418"
+      fill="none"
+      stroke="#ffffff"
+      stroke-width="18"
+      stroke-dasharray="24 22"
+    />
+    <!-- Rechte Seite -->
+    <path
+      d="M 256 146 L 406 112 C 418 109 428 118 428 130 L 428 362 C 428 373 419 382 408 384 L 256 418"
+      fill="none"
+      stroke="#d8efe6"
+      stroke-width="18"
+      stroke-dasharray="24 22"
+    />
+    <!-- Mittlere Falzlinie / Buchrücken-Linie -->
+    <line
+      x1="256"
+      y1="158"
+      x2="256"
+      y2="406"
+      stroke="#9ee0c4"
+      stroke-width="16"
+      stroke-dasharray="22 22"
+    />
+
+    <!-- Feine Format-/Beschnitt-Ecken außen als Druckvorstufen-Akzent -->
+    <path d="M 64 114 L 64 92 L 86 92" fill="none" stroke="#8fd6b8" stroke-width="8" opacity="0.7"/>
+    <path d="M 448 114 L 448 92 L 426 92" fill="none" stroke="#8fd6b8" stroke-width="8" opacity="0.7"/>
+  </g>
+
+  <!-- Schere unten rechts (wie bei Book Creator, in Atelier-Farben) -->
+  <g transform="translate(348, 336) rotate(-18)" filter="url(#iconDropShadow)">
+    <!-- Untere Klinge -->
+    <path d="M 4 -4 L -88 34 L -80 44 L 10 4 Z" fill="#d8efe6"/>
+    <!-- Obere Klinge -->
+    <path d="M 4 4 L -88 -34 L -80 -44 L 10 -4 Z" fill="#ffffff"/>
+    <!-- Drehpunkt -->
+    <circle cx="-12" cy="0" r="8" fill="#153b30" stroke="#9ee0c4" stroke-width="3.5"/>
+    <!-- Griff-Öse oben -->
+    <ellipse cx="38" cy="-26" rx="28" ry="18" transform="rotate(-24 38 -26)" fill="none" stroke="#ffffff" stroke-width="14"/>
+    <!-- Griff-Öse unten -->
+    <ellipse cx="38" cy="26" rx="28" ry="18" transform="rotate(24 38 26)" fill="none" stroke="#9ee0c4" stroke-width="14"/>
+  </g>
+</svg>
